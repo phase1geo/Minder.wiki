@@ -1,6 +1,6 @@
 The interface for Minder is intended to be minimal, putting the focus on the content itself. The main window is comprised of three main components:
 
-* The header bar
+* [[The header bar|Header Bar]]
 * The mind-map canvas
 * The sidebar
 

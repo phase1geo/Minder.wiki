@@ -28,4 +28,4 @@ The _Image_ area will either display a button to click on to add an image to the
 
 #### Button Bar
 
-TBD
+

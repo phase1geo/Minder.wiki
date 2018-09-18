@@ -1,6 +1,6 @@
 To view functionality and information about the currently selected node, select the **Node** tab at the top of the sidebar. This will allow you to quickly change any of the node properties for the currently selected node as well as access quick functions for the current node. All changes made in this panel will be immediately and automatically saved to the current document.
 
-INSERT IMAGE
+![Node Sidebar](https://github.com/phase1geo/Minder/wiki/images/node-property-panel.png)
 
 #### Title
 

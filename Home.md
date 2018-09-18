@@ -1,3 +1,3 @@
 Welcome to the Minder wiki!
 
-* [[Documentation|doc-main]]
+* [[Documentation|Table of Contents]]

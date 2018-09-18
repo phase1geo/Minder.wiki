@@ -63,6 +63,8 @@ INSERT IMAGE
 
 To view functionality and information about the currently selected node, select the **Node** tab at the top of the sidebar. This will allow you to quickly change any of the node properties for the currently selected node as well as access quick functions for the current node. All changes made in this panel will be immediately and automatically saved to the current document.
 
+INSERT IMAGE
+
 The _Title_ field allows the text that is displayed in the node in the canvas to be changed. To edit, simply select text or insert the cursor at the desired location and type.
 
 The _Task_ toggle will cause the task functionality for the current node to be enabled or disabled. If a node is enabled as a task, the canvas will display a small circle to the left of the node text which can be clicked on using the mouse to indicate that the task has been completed or not. Hovering the mouse over a task circle will display the task completion percent for the given node.

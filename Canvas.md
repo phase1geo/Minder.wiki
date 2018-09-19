@@ -1,10 +1,20 @@
 This is the main area below the header bar where the user can create, edit, view and rearrange mind map nodes.
 
-INSERT IMAGE
+The following is a representation of this area.
 
-TBD
+![Mind Map Canvas](https://github.com/phase1geo/Minder/wiki/images/canvas.png)
 
-#### Canvas Contextual Menu
+### Navigating the Canvas
+
+* To scroll the contents of the canvas, click on the canvas in an area not occupied with the node and, while the left mouse button is held down, move the mouse in the direction to scroll.
+* To select a node, simply click on any node in the canvas. This will cause the node to be drawn with a selection around the entire node's contents and will make this node the "current" node. Any actions selected in the contextual menu will be applied to this node. To deselect the node, simply click on any space in the canvas not occupied by a node.
+* To edit the text within a node, double click on the text area of the node. This will cause the entire text of the node to be selected and the cursor will be drawn.
+
+### Editing Node Text
+
+* When node text is in edit mode (by double-clicking on the node text in the canvas), all text will be selected, allowing you to start entering new text for the node.
+
+### Canvas Contextual Menu
 
 By right-clicking anywhere in the canvas, you can bring up a contextual menu that provides an extensive list of functionality to use within the canvas.
 

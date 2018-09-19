@@ -48,6 +48,8 @@ This function can also be accessed with the keyboard shortcut **Control-Shift-Z*
 
 ***
 
+### Document Name
+
 In the middle of the header bar, the name of the current document will be displayed. If the document is unnamed, the name will read "Unnamed Document". To change the document from an unnamed document to a named document, use the **Save Document As** button in the header bar.
 
 ***

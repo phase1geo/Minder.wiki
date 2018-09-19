@@ -62,7 +62,7 @@ Clicking on this button will display the document search and search filter popup
 
 ### Export
 
-Clicking on this button will display a menu that will provide a series of exporting options. More information on export support can be found [[here|Export]].
+Clicking on this button will display a menu that will provide a series of exporting options. More information on export support can be found [[here|Exporting]].
 
 ### Show/Hide Sidebar
 

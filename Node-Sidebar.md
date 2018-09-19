@@ -4,7 +4,7 @@ To view functionality and information about the currently selected node, select 
 
 #### Title
 
-The _Title_ field allows the text that is displayed in the node in the canvas to be changed. To edit, simply select text or insert the cursor at the desired location and type.
+The _Title_ field allows the text that is displayed in the node in the canvas to be changed. To edit, simply select text or insert the cursor at the desired location and type. You can insert any of the system emoji in this text field by using Control-. (period) and selecting any of the available emoji in the window.
 
 #### Task
 
@@ -20,12 +20,11 @@ The _Link Color_ button displays the current color associated with the node and 
 
 #### Note
 
-The _Note_ text field allows the user to attach additional textual information to the node. If this field contains text, a special icon will be displayed to the right of the node text in the canvas. If this field is empty, the node icon in the canvas will be removed. You can display the note associated with the node as a tooltip by hovering the mouse pointer over a note icon.
+The _Note_ text field allows the user to attach additional textual information to the node. If this field contains text, a special icon will be displayed to the right of the node text in the canvas. If this field is empty, the node icon in the canvas will be removed. You can display the note associated with the node as a tooltip by hovering the mouse pointer over a note icon. You can insert any of the system emoji in this text field by using Control-. (period) and selecting any of the available emoji in the window.
 
 #### Image
 
 The _Image_ area will either display a button to click on to add an image to the current node (if one doesn't currently exist) or it will display the current image as a thumbnail. To add an image, simply click on the **Add Image...** button which will display a standard file chooser. Choosing a file and clicking on the "Select" button will display the image in the sidebar and add an image to the node within the canvas. If the mouse cursor is hovering over the image thumbnail, two buttons will be overlayed on the image. The left button that looks like a pencil, if clicked, will allow the image to be edited in the image editor. The right button that looks like a trash can, if clicked, will remove the image from the current node, updating the canvas as well. To associate a different image with a node, you can either remove it using the trash can icon, click on the edit button and change the image within the image editor, or you can drag and drop an image onto the current image to change it.
 
 #### Button Bar
-
 

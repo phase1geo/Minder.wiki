@@ -1,12 +1,14 @@
-If the **Current** tab of the sidebar is active and a node is selected in the mind-map, that node's properties will be displayed within the tab as shown below. Any property can be changed which will be immediately reflected in the mind-map canvas and automatically saved to file.
+To view functionality and information about the currently selected node, select the **Node** tab at the top of the sidebar. This will allow you to quickly change any of the node properties for the currently selected node as well as access quick functions for the current node. All changes made in this panel will be immediately and automatically saved to the current document.
 
-![Node Sidebar](https://github.com/phase1geo/Minder/wiki/images/node-property-panel.png)
+The following is a representation of this panel:
+
+![Node Sidebar Property Panel](https://github.com/phase1geo/Minder/wiki/images/node-property-panel.png)
+
+<u>Important Note:</u> If a node is not currently selected this panel will be blank.
 
 #### Title
 
-The _Title_ field allows the text that is displayed in the node in the canvas to be changed. To edit, simply select text or insert the cursor at the desired location and type.
-
-To insert an emoji at the current insertion cursor position, use the Control-. keyboard shortcut to display the emoji picker window.
+The _Title_ field allows the text that is displayed in the node in the canvas to be changed. To edit, simply select text or insert the cursor at the desired location and type. You can insert any of the system emoji in this text field by using Control-. (period) and selecting any of the available emoji in the window.
 
 #### Task
 
@@ -22,9 +24,7 @@ The _Link Color_ button displays the current color associated with the node and 
 
 #### Note
 
-The _Note_ text field allows the user to attach additional textual information to the node. If this field contains text, a special icon will be displayed to the right of the node text in the canvas. If this field is empty, the node icon in the canvas will be removed. You can display the note associated with the node as a tooltip by hovering the mouse pointer over a note icon.
-
-To insert an emoji at the current insertion cursor position, use the Control-. keyboard shortcut to display the emoji picker window.
+The _Note_ text field allows the user to attach additional textual information to the node. If this field contains text, a special icon will be displayed to the right of the node text in the canvas. If this field is empty, the node icon in the canvas will be removed. You can display the note associated with the node as a tooltip by hovering the mouse pointer over a note icon. You can insert any of the system emoji in this text field by using Control-. (period) and selecting any of the available emoji in the window.
 
 #### Image
 
@@ -32,6 +32,20 @@ The _Image_ area will either display a button to click on to add an image to the
 
 #### Button Bar
 
-The button bar at the bottom of the tab contains additional functions that can be performed on the current node. These functions are as follows:
+At the bottom of the panel are four buttons that allow you to quickly operate on the current node.
 
-##### TBD
+##### Copy Node
+
+Copies the current node and its descendants for the purposes of pasting it onto another node.
+
+##### Cut Node
+
+Copies the current node and its descendants for the purposes of pasting it onto another node and then removes the current node and its descendants from the canvas.
+
+##### Detach Node
+
+Removes the link from the current node to its parent node, making the current node a root node of a new tree.
+
+##### Delete Node
+
+Removes the current node and its descendants from the canvas.

@@ -9,6 +9,7 @@
   * [[Images|Adding Images]]
   * [[Tasks|Adding Tasks]]
   * [[Notes|Adding Notes]]
+  * [[Connections|Adding Connections]]
 * [[Changing the View]]
   * [[Zoom]]
   * [[Node Folding]]

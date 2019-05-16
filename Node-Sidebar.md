@@ -1,10 +1,12 @@
-To view functionality and information about the currently selected node, select the **Node** tab at the top of the sidebar. This will allow you to quickly change any of the node properties for the currently selected node as well as access quick functions for the current node. All changes made in this panel will be immediately and automatically saved to the current document.
+If the **Current** tab of the sidebar is active and a node is selected in the mind-map, that node's properties will be displayed within the tab as shown below. Any property can be changed which will be immediately reflected in the mind-map canvas and automatically saved to file.
 
 ![Node Sidebar](https://github.com/phase1geo/Minder/wiki/images/node-property-panel.png)
 
 #### Title
 
 The _Title_ field allows the text that is displayed in the node in the canvas to be changed. To edit, simply select text or insert the cursor at the desired location and type.
+
+To insert an emoji at the current insertion cursor position, use the Control-. keyboard shortcut to display the emoji picker window.
 
 #### Task
 
@@ -22,10 +24,14 @@ The _Link Color_ button displays the current color associated with the node and 
 
 The _Note_ text field allows the user to attach additional textual information to the node. If this field contains text, a special icon will be displayed to the right of the node text in the canvas. If this field is empty, the node icon in the canvas will be removed. You can display the note associated with the node as a tooltip by hovering the mouse pointer over a note icon.
 
+To insert an emoji at the current insertion cursor position, use the Control-. keyboard shortcut to display the emoji picker window.
+
 #### Image
 
 The _Image_ area will either display a button to click on to add an image to the current node (if one doesn't currently exist) or it will display the current image as a thumbnail. To add an image, simply click on the **Add Image...** button which will display a standard file chooser. Choosing a file and clicking on the "Select" button will display the image in the sidebar and add an image to the node within the canvas. If the mouse cursor is hovering over the image thumbnail, two buttons will be overlayed on the image. The left button that looks like a pencil, if clicked, will allow the image to be edited in the image editor. The right button that looks like a trash can, if clicked, will remove the image from the current node, updating the canvas as well. To associate a different image with a node, you can either remove it using the trash can icon, click on the edit button and change the image within the image editor, or you can drag and drop an image onto the current image to change it.
 
 #### Button Bar
 
+The button bar at the bottom of the tab contains additional functions that can be performed on the current node. These functions are as follows:
 
+##### TBD

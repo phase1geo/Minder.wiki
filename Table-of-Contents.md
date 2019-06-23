@@ -13,6 +13,8 @@
 * [[Changing the View]]
   * [[Zoom]]
   * [[Node Folding]]
+  * [[Search]]
+  * [[Focus Mode]]
 * [[Search]]
 * [[Exporting]]
 * [[Keyboard shortcuts]]

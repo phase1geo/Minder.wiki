@@ -8,6 +8,7 @@
   * [[Nodes|Creating Nodes]]
   * [[Images|Adding Images]]
   * [[Tasks|Adding Tasks]]
+  * [[URL Links|Adding URL Links]]
   * [[Notes|Adding Notes]]
   * [[Connections|Adding Connections]]
 * [[Changing the View]]

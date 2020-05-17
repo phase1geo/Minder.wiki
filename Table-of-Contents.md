@@ -11,6 +11,7 @@
   * [[URL Links|Adding URL Links]]
   * [[Notes|Adding Notes]]
   * [[Connections|Adding Connections]]
+  * [[Quick Entry|Adding Nodes With Quick Entry]]
 * [[Changing the View]]
   * [[Zoom]]
   * [[Node Folding]]

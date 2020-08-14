@@ -6,7 +6,9 @@ The following is a representation of this area.
 
 ### Navigating the Canvas
 
-* To scroll the contents of the canvas, click on the canvas in an area not occupied with the node and, while the left mouse button is held down, move the mouse in the direction to scroll.
+* To pan the contents of the canvas, hold down the Alt key while moving the mouse cursor.
+* To scroll up/down with a mouse, use the scrollwheel.  To scroll left/right with a mouse, hold down the Shift key while using the scrollwheel.
+* To draw a selection box around nodes, click anywhere on the canvas that is not occupied by an element and press the left mouse button while moving the mouse cursor.
 * To select a node, simply click on any node in the canvas. This will cause the node to be drawn with a selection around the entire node's contents and will make this node the "current" node. Any actions selected in the contextual menu will be applied to this node. To deselect the node, simply click on any space in the canvas not occupied by a node.
 * To edit the text within a node, double click on the text area of the node. This will cause the entire text of the node to be selected and the cursor will be drawn.
 

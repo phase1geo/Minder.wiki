@@ -11,6 +11,8 @@
   * [[URL Links|Adding URL Links]]
   * [[Notes|Adding Notes]]
   * [[Connections|Adding Connections]]
+  * [[Node Groups|Adding Node Groups]]
+  * [[Stickers|Adding Stickers]]
   * [[Quick Entry|Adding Nodes With Quick Entry]]
 * [[Changing the View]]
   * [[Zoom]]

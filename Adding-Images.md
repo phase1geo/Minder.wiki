@@ -1,6 +1,6 @@
 Minder supports adding user images to mind-maps as a part of a node in the tree.
 
-## Special Note About Image Handling in Minder
+### Special Note About Image Handling in Minder
 
 Images are handled in a special way with Minder that is worth noting here.
 
@@ -8,7 +8,7 @@ When an image is added to a mind-map (either from a file, from the clipboard, or
 
 Once the .pminder file has been created, it can be opened by Minder as you would with any other importable file type.  In this case, when a .pminder file is created, the stored images will be copied into the user's data directory where it will be used as normal.
 
-## Adding an Image
+### Adding an Image
 
 Adding images can be done in several ways:
 
@@ -17,7 +17,7 @@ Adding images can be done in several ways:
 - Copy an image to the clipboard, select a node in the mind-map and select Paste option (Control-V).
 - Select a node, go to the Node Inspector sidebar panel, and click the "Add Image..." button at the bottom of the panel.  This will display an open file dialog to select an image to add to the node.
 
-## Changing an Image
+### Changing an Image
 
 Once a node has been associated with an image, you can change the image to a different image in the following ways:
 
@@ -27,7 +27,7 @@ Once a node has been associated with an image, you can change the image to a dif
 - Copy and image to the clipboard and paste it into the node.
 - Select a node, go to the Node Inspector sidebar panel and click on the edit button just above the image in the sidebar to display the image editor.  Modify the image as described above.
 
-## Removing an Image
+### Removing an Image
 
 There are several ways to remove the image from a node:
 
@@ -35,10 +35,10 @@ There are several ways to remove the image from a node:
 - Select a node, put the Node Inspector sidebar panel into view, and click on the trash icon just above the image.
 - Double-click an image to display the image editor, select the trash icon, and click on the **Apply** button.
 
-## Resizing an Image
+### Resizing an Image
 
 To resize an image within a node, click and drag the resize area at the top of the node to the left/right to make the image larger or smaller.  The image will always maintain its proportions.
 
-## Cropping an Image
+### Cropping an Image
 
 To crop an image, double-click the image to show the image editor.  Then click and drag any of the crop handles to adjust the cropping.  Finally, click the Apply button to commit the cropping to the node image.

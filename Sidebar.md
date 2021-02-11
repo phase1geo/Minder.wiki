@@ -7,4 +7,5 @@ INSERT IMAGE
 
 * [[Current Properties Panel|Current Sidebar]]
 * [[Style Properties Panel|Style Sidebar]]
+* [[Sticker Properties Panel|Adding Stickers]]
 * [[Map Properties Panel|Map Sidebar]]

@@ -22,4 +22,4 @@ Adding a sticker to a connection is the same process as attaching a sticker to a
 
 ### Adding a Sticker to the Mind Map
 
-To add a sticker anywhere else on the mind map, simply drag and drop the sticker to the desired location on the mind map.  Stickers on mind maps can be resized by dragging the resize handle to the left or right.  To delete a sticker, select it, right-click and choose the **Remove Sticker** menu option from the contextual menu.
+To add a sticker anywhere else on the mind map, simply drag and drop the sticker to the desired location on the mind map.  Stickers on mind maps can be resized by dragging the resize handle to the left or right.  To delete a sticker, select it, and hit the Delete key.

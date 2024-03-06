@@ -4,8 +4,8 @@ Changing style settings when items are selected will only impact the selected it
 
 Let's take a closer look at the style settings for each of the following groups:
 
-- [[Branch-Options-Group|Branch Options]]
-- [[Link-Options-Group|Link Options]]
-- [[Node-Options-Group|Node Options]]
-- [[Connection-Options-Group|Connection Options]]
-- [[Callout-Options-Group|Callout Options]]
+- [[Branch Options|Branch-Options-Group]]
+- [[Link Options|Link-Options-Group]]
+- [[Node Options|Node-Options-Group]]
+- [[Connection Options|Connection-Options-Group]]
+- [[Callout Options|Callout-Options-Group]]

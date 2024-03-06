@@ -1,6 +1,6 @@
 * [[Introduction]]
-* [[User Interface]]
-  * [[Header Bar]]
+* [[User-Interface|User Interface]]
+  * [[Header-Bar|Header Bar]]
   * [[Canvas]]
   * [[Sidebar]]
 * [[Handling a Document]]

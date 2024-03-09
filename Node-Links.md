@@ -15,3 +15,7 @@ To create a node link to a node in a mind map in a different file, open that min
 ### Removing a node link
 
 To remove an existing node link from a node, simply select that node and hit the **'y'** key.  This will remove the linked node arrow regardless of whether the linked node is containined in the same or different map.
+
+### Adding Node Links to Notes
+
+If you would like to link a node to more than one node in either the same mind map or a different one, this can be accomplished using the node note area. Simply copy the node to link to using **Control-c** and then paste into the node's note that will contain the link. The resulting text that will be pasted will look like a Markdown link. To select a linked node using the notes field, simply 'Control+mouse click' on the underlined portion of the node link. This will select that node and place it into view within the canvas. If the node exists in a separate mind map, that mind map will be loaded into Minder (if it is not already loaded), the node will be selected and placed into view in that mind map's tab.

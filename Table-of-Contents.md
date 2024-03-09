@@ -3,7 +3,6 @@
   * [[Header-Bar|Header Bar]]
   * [[Canvas]]
   * [[Sidebar]]
-* [[Handling a Document]]
 * [[Creating a Mind Map]]
   * [[Nodes|Creating Nodes]]
   * [[Images|Adding Images]]

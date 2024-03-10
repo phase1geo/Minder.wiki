@@ -1,6 +1,6 @@
 Multiple nodes can be visually grouped with a node group.  The group is visualized by drawing a colorized background with an alpha channel for only those nodes that are a part of the group.  The color of the background is the same color of the main node within the group.  Multiple node groups can be drawn and can overlap each other as each node can be a part of more than one group concurrently.
 
-Node groups can also contain notes.
+Node groups can also contain notes which can help document why the node group exists or other relevant information.
 
 ### Creating a Node Group for a Subtree
 

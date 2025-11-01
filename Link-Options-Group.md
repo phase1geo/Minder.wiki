@@ -13,3 +13,7 @@ You may change the width of the link line using the associated scrollbar, slidin
 ### Link Arrow
 
 If the associated switch is enabled for this option, a small arrow will be drawn in the direction of the parent to the child. Disabling this option will remove the arrow.
+
+### Link Arrow Size
+
+Sliding the link arrow size slider to the left will decrease the size of the links with arrows while sliding to the right will increase them.  Four sizes are provided: Small, Medium, Large, and Extra Large.  This option is only changeable if the Link Arrow is enabled.

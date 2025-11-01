@@ -19,5 +19,6 @@
   * [[Node Folding]]
   * [[Search]]
   * [[Focus Mode]]
+  * [[Brainstorming]]
 * [[Exporting]]
 * [[Keyboard shortcuts]]

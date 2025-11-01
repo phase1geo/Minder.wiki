@@ -8,6 +8,10 @@ This dropdown allows the user to make the connection line solid or various dash 
 
 This dropdown allows the user to change the arrows drawn on the connection. You can select no arrows, unidirectional arrows in either direction, and a bidirectional arrow. Changing this value will immediately update the arrows on the selected connection.
 
+### Arrow Size
+
+Sliding the arrow size slider to the left will decrease the size of the arrow heads while sliding to the right will increase them.  Four sizes are provided: Small, Medium, Large, and Extra Large.
+
 ### Line Width
 
 Sliding this slider to the left will decrease the width of the connection line while sliding it to the right will increase the width of the connection line.

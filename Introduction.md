@@ -8,4 +8,4 @@ The entire tree can layout can be changed on the fly to help make the informatio
 
 Minder has support for zooming to help you focus on the current topic. It also has support for searching and filtering to help you find the information that you need.
 
-    On the output side, Minder supports many different output formats to help it fit into your workflow, including native printing support.
+On the output side, Minder supports many different output formats to help it fit into your workflow, including native printing support.

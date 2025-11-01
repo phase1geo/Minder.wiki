@@ -17,3 +17,11 @@
 - `/usr/local/share/gtksourceview-4/styles/com.github.phase1geo.minder.xml`
 
 ***
+
+**Q**. After upgrading to Minder 2.0 and starting the application, I am seeing a new popup that is asking me what I want to do with my existing mindmaps.  What is going on here?
+
+**A**. Minder 2.0 changes the saved format of the .minder files.  Prior to Minder 2.0, .minder files were a simple XML file that represented the state of the mind map, but it was not robust enough to store other data used in the mind map such as images.  The Minder 2.0 .minder format changes this.  It is still a single file, but it is a zipped file which contains all the necessary files to represent a mind map.  It also is robust enough to provide new features in the future.
+
+Since the .minder files are different formats, these files either need to be upgraded to the new format (which Minder can do for you) or they can be opened in "read only" mode since Minder no longer supports modifying/saving to the older formats.  It should be noted that files opened in "read only" mode can always be saved into the new version by clicking on the **Save As** button in the application header bar.  In addition to opening in read-only mode, Minder can upgrade the files using the same name as the older version.  It can also, optionally, rename the older version prior to upgrading the file.
+
+***

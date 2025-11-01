@@ -8,4 +8,4 @@ To make the matched item the currently selected item, simply click or use the ke
 
 In addition to simply entering text, you can control what item types (Node, Connection, Callout), what text types (Title, Note), fold state (Folded, Unfolded), and task type (Task, Non-task). Unchecking any of these search criteria boxes will limit what is searched for.
 
-Additionally, you may specify to the search interface whether you want to search the current mind map or any other mind maps currently opened within Minder.
+Additionally, you may specify to the search interface whether you want to search the current mind map or all mind maps currently opened within Minder.

@@ -4,3 +4,4 @@ Apart from creating and editing a mind map, Minder has useful tools for viewing 
 - [[Node-Folding]]
 - [[Search]]
 - [[Focus-Mode]]
+- [[Brainstorming]]

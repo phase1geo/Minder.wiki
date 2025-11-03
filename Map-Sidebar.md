@@ -46,9 +46,7 @@ After a custom theme has been created, you can re-edit the theme at any time by 
 
 Additionally, you can delete a custom theme by double-clicking the theme and clicking on the `Delete` button in the bottom-left corner of the theme editor panel.
 
-
-
-![Custom Theme Editor Panel](/home/trevorw/projects/Minder.wiki/images/theme-editor-panel.png)
+![Custom Theme Editor Panel](images/theme-editor-panel.png)
 
 #### Button Bar
 

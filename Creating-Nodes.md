@@ -37,23 +37,25 @@ To operate on a specific node or view its content within the sidebar, that node 
 
 ##### Selecting a Node with the Mouse/Trackpad
 
-To select any node within the mind-map, simply locate it and left-click on it with the mouse.  When a node is selected, it will be specially highlighted to alert you that the node is selected.
+To select any node within the mind-map, simply locate it and left-click on it with the mouse.  When a node is selected, it will be specially highlighted to alert you that the node is selected. You can select more than one node by holding the **Shift** key while clicking nodes. Additionally, you can select nodes by clicking anywhere on the mindmap that is empty space and then left-click and drag out a rectangle selection box over the nodes to select.
 
 ##### Selecting a Node with the Keyboard
 
 The following table lists the various keyboard keys that can be used to navigate around the mind-map, selecting a new node.
 
-| Key | Description |
-| - | - |
-| m | If no node is currently selected, selects the root node of the first node tree in the mind map.  If any node is currently selected, the root node of the current node tree will be selected. |
-| c | If a node is currently selected, selects the first child node of the current node. |
-| n | If a node is currently selected, selects the next sibling node of the current node. |
-| p | If a node is currently selected, selects the previous sibling node of the current node. |
-| a | If a node is currently selected, selects the parent node of the current node. |
-| &rarr; | If a node is currently selected, selects the node that is immediately to the right of this node. If this node is a child node of the selected node, either the first child will be selected (if we have never navigated to a child node before) or the last selected child of this node. |
-| &larr; | If a node is currently selected, selects the node that is immediately to the left of this node.  Same rule applies if the node to the left is a child node. |
-| &uarr; | If a node is currently selected, selects the node that is immediately above this node.  Same rule applies if the node above is a child node. |
-| &darr; | If a node is currently selected, selects the node that is immediately below this node.  Same rule applies if the node below is a child node. |
+| Key     | Description                                                                                                                                                                                                                                                                              |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| m       | If no node is currently selected, selects the root node of the first node tree in the mind map.  If any node is currently selected, the root node of the current node tree will be selected.                                                                                             |
+| c       | If a node is currently selected, selects the first child node of the current node.                                                                                                                                                                                                       |
+| n       | If a node is currently selected, selects the next sibling node of the current node.                                                                                                                                                                                                      |
+| p       | If a node is currently selected, selects the previous sibling node of the current node.                                                                                                                                                                                                  |
+| a       | If a node is currently selected, selects the parent node of the current node.                                                                                                                                                                                                            |
+| &rarr;  | If a node is currently selected, selects the node that is immediately to the right of this node. If this node is a child node of the selected node, either the first child will be selected (if we have never navigated to a child node before) or the last selected child of this node. |
+| &larr;  | If a node is currently selected, selects the node that is immediately to the left of this node.  Same rule applies if the node to the left is a child node.                                                                                                                              |
+| &uarr;  | If a node is currently selected, selects the node that is immediately above this node.  Same rule applies if the node above is a child node.                                                                                                                                             |
+| &darr;  | If a node is currently selected, selects the node that is immediately below this node.  Same rule applies if the node below is a child node.                                                                                                                                             |
+| d       | If a node is currently selected, deselects the current node and selects all of the current node's children.                                                                                                                                                                              |
+| Shift+d | If a node is currently selected, adds the current node's children to the selection, keeping the current node selected as well.                                                                                                                                                           |
 
 #### Detaching a Node
 
@@ -62,6 +64,10 @@ Sometimes it will be necessary to create a new tree in the mind-map from an exis
 #### Attaching a Node
 
 Additionally, there may be the need to either attach a node tree to another existing node tree, or you may need to move a node from one spot in the tree to another spot in the tree. To create these connections, simply click and drag an existing node until the node is over the node to attach to (the node to attach to will be highlighted) and then release the left mouse button to change the attachment.  The moved node will detach itself from its current parent node and attach itself to the new parent node.
+
+#### Attaching Multiple Nodes
+
+If more than one node is selected, Minder allows you to move only the selected nodes (i.e., not their subtrees) to a node where the selected nodes will be added to the attached node as siblings (regardless of their original relationship to each other). When this attachment occurs, the previous children nodes of their moved parent will attach themselves to the moved parent's original parent node. 
 
 #### Copy, Cut and Paste a Node
 
@@ -72,5 +78,3 @@ To copy or cut a node, make sure that it is selected and use the ubiquitous Cont
 #### Editing the Node Title
 
 To change the node's title text in the canvas, either double-click on the node with left mouse button or select the node and press the **e** key to begin the editing process.  When a node's title is editable, the text will be selected and the insertion cursor will be displayed within the text area.  Text editing, navigation and selection is performed using all of the standard editing capabilities for a text field within Gtk applications. To complete editing a node's title, press the **Return** key or **Escape** key.  This will exit editing mode for the node and return it to the selected state.
-
-Alternatively, you can edit the node's title within the [[Node Sidebar]] when a node is selected.

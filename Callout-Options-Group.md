@@ -4,6 +4,10 @@ Callouts are associated with nodes but have their own styling options. Callouts 
 
 Clicking this button will display a font selection dialog which will allow you to change the font and font size used to display the text in the selected callout. When the dialog is closed, the selected font and font size will be immediately applied to the selected callout.
 
+### Text Alignment
+
+Allows text to be aligned to the right, left or center of the node text area. The alignment will be especially noticable when the node text occupies more than one line.
+
 ### Padding
 
 Sliding this slider to the left will decrease the amount of space between the callout text and its box border while sliding to the right will increase this space.

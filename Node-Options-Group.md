@@ -24,6 +24,10 @@ This slider affects the amount of space between the border of the node and the r
 
 Clicking the font button and choosing a new font and/or font size will apply that font and font sizing to the selected node(s) when the font selection window is closed.
 
+### Text Alignment
+
+Allows text to be aligned to the right, left or center of the node text area.  The alignment will be especially noticable when the node text occupies more than one line.
+
 ### Width
 
 This style value impacts the maximum default width of the node. Sliding the slider to the left will decrease the width of the node while sliding to the right will increase the width of the node. When entering text in a node, when the node size reaches this width value, text will be wrapped and the node will group horizontally.

@@ -24,6 +24,10 @@ Sliding this slider will change the amount of space between the connection text 
 
 Clicking this button will display a font selection dialog, allowing you to change the type of font used in connection text along with its size. When the dialog is exited, the font changes will have an immediate impact on the selected connection.
 
+### Text Alignment
+
+Allows text to be aligned to the right, left or center of the node text area. The alignment will be especially noticable when the node text occupies more than one line.
+
 ### Title Width
 
 Specifies the maximum default size of connection text boxes. If the text within the box attempts to exceed this size, line wrapping will occur and the title box will increase in vertical size.
